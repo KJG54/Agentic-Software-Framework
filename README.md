@@ -1,12 +1,11 @@
 # Agentic Software Framework
 
-App Builder V2 is a CLI-first, artifact-driven workbench for moving an idea through a repeatable application-building loop:
+A command-line tool for building small apps with AI coding agents. It takes an idea through a fixed set of steps (requirements, plan, scaffold, build, test, review, ship) and saves each step's output as a file in the repo, so the next agent or person can pick up where the last one stopped.
 
-```text
-Idea -> Requirements -> Plan -> Scaffold -> Build -> Test -> Review -> Ship
-```
+It also lets several agents work in the same repository without stepping on each other. Each agent claims a task, works on it, and hands it off with a status, and the tool checks that a task is ready before anyone builds on it.
 
-The full loop is implemented end to end, built on a multi-agent coordination foundation: versioned contracts, a root config, focused agent rules, an internal coordination worktree, claims, handoffs, readiness checks, and generated status.
+- **Status:** complete end to end; all 66 tests pass (`node --test "tests/**/*.test.js"`).
+- **Built with:** Node.js 18+, no outside packages.
 
 > New here? Start with **[GUIDE.md](GUIDE.md)** — a plain-language tour of what this is, everything it does, and the whole workflow step by step. This README is the quick command reference.
 
